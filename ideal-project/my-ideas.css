@@ -1,0 +1,17 @@
+.owner-page { padding-block: 36px 64px; }
+.owner-page h1 { color: #172b59; margin: 0 0 12px; }
+.owner-page h2 { font-size: 20px; margin: 0; }
+.owner-page #notice, .owner-page #ideaNumber { color: #475975; overflow-wrap: anywhere; }
+.owner-layout { display: grid; grid-template-columns: minmax(180px, 1fr) minmax(0, 2fr); gap: 24px; align-items: start; }
+.owner-layout ul { list-style: none; margin: 0; padding: 0; }
+.owner-page button { font: inherit; cursor: pointer; padding: 9px 15px; border: 1px solid #c7d6ed; border-radius: 10px; background: #fff; color: #234e94; }
+.owner-layout li button { display: block; width: 100%; margin-bottom: 6px; text-align: left; overflow-wrap: anywhere; }
+.owner-layout li button[aria-current=true] { border-color: #3768f5; background: #edf3ff; }
+.owner-layout form { padding: 22px; border: 1px solid #dbe4f1; border-radius: 16px; }
+.owner-layout label { display: grid; gap: 5px; margin: 12px 0; font-weight: 600; }
+.owner-layout input, .owner-layout textarea, .owner-layout select { width: 100%; padding: 10px; color: #182b4c; font: inherit; border: 1px solid #bccbdf; border-radius: 8px; }
+.owner-layout img { max-width: 100%; max-height: 220px; object-fit: contain; }
+.owner-layout button[type=submit] { background: #245bcc; color: #fff; }
+.owner-page button:disabled { opacity: .6; }
+.owner-page [hidden] { display: none; }
+@media (max-width: 650px) { .owner-layout { grid-template-columns: 1fr; gap: 14px; } }

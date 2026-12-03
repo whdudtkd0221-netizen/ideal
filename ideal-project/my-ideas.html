@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>내 아이디어 | ideal</title>
+  <link rel="stylesheet" href="explore.css">
+  <link rel="stylesheet" href="account.css">
+  <link rel="stylesheet" href="my-ideas.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="explore.html" aria-label="아이디어 탐색으로"><img src="images/ideal-logo.png" alt="ideal"></a>
+    <nav class="main-nav" aria-label="주요 메뉴"><a href="explore.html">아이디어 탐색</a><a href="seller.html">아이디어 등록</a></nav>
+    <nav class="account-bar" data-account aria-label="회원 메뉴"></nav>
+  </header>
+  <main class="container owner-page">
+    <h1>내 아이디어</h1>
+    <p id="notice" role="status">등록 내역을 확인하고 있습니다.</p>
+    <button type="button" id="retry" hidden>목록 다시 확인</button>
+    <div class="owner-layout">
+      <ul id="items" aria-label="내 등록 목록"></ul>
+      <form id="editor" hidden>
+        <h2>아이디어 수정</h2>
+        <p id="ideaNumber"></p>
+        <div id="images"></div>
+        <label>제목<input name="title" required maxlength="120"></label>
+        <label>한 줄 소개<input name="intro" required maxlength="300"></label>
+        <label>카테고리<input name="category" required maxlength="40"></label>
+        <label>상세 설명<textarea name="description" rows="5" required maxlength="3000"></textarea></label>
+        <label>희망 가격 (원)<input name="price" inputmode="numeric" pattern="[0-9]{1,15}" maxlength="15" required></label>
+        <label>공개 여부<select name="visibility"><option>공개</option><option>비공개</option></select></label>
+        <button type="submit" id="save">수정 저장</button>
+      </form>
+    </div>
+  </main>
+  <script src="session.js"></script>
+  <script src="my-ideas.js"></script>
+</body>
+</html>

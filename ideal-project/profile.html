@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>내 정보 | ideal</title><link rel="stylesheet" href="explore.css"><link rel="stylesheet" href="account.css"><link rel="stylesheet" href="my-ideas.css"></head>
+<body><header class="site-header"><a href="explore.html">ideal · 아이디어 탐색</a><nav class="account-bar" data-account aria-label="회원 메뉴"></nav></header>
+<main class="container owner-page"><h1>내 정보</h1><p id="notice" role="status">정보를 확인하고 있습니다.</p><div class="owner-layout"><form id="profile" hidden>
+<p id="email"></p><label>닉네임<input name="nickname" maxlength="30" required></label><label>회사 / 단체 / 개인 이름<input name="displayName" maxlength="50"></label>
+<fieldset id="passwordFields"><legend>비밀번호 변경</legend><label>현재 비밀번호<input name="currentPassword" type="password" autocomplete="current-password"></label><label>새 비밀번호<input name="newPassword" type="password" minlength="8" maxlength="128" autocomplete="new-password"></label><label>새 비밀번호 확인<input name="confirmation" type="password" autocomplete="new-password"></label></fieldset>
+<p id="googleNote" hidden>Google 계정에서 비밀번호를 관리할 수 있습니다.</p><button type="submit">저장</button></form></div></main><script src="session.js"></script><script src="profile.js"></script></body></html>

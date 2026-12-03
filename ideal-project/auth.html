@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="ideal 로그인 및 회원가입">
+  <title>로그인 / 회원가입 | ideal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+  <main class="auth-page">
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <a class="back-home" href="index.html" aria-label="메인 페이지로 이동">← 메인으로</a>
+
+    <section class="auth-card" aria-labelledby="welcomeTitle">
+      <a class="logo-link" href="index.html" aria-label="ideal 메인으로 이동">
+        <img src="images/ideal-logo.png" alt="ideal">
+      </a>
+      <h1 id="welcomeTitle">아이딜에 오신 것을 환영합니다</h1>
+      <p class="welcome-copy">아이디어의 가치를 더하는 플랫폼, 아이딜과 함께하세요!</p>
+
+      <div class="auth-tabs" role="tablist" aria-label="로그인 및 회원가입">
+        <button class="auth-tab active" id="loginTab" type="button" role="tab" aria-selected="true" aria-controls="loginPanel">로그인</button>
+        <button class="auth-tab" id="signupTab" type="button" role="tab" aria-selected="false" aria-controls="signupPanel">회원가입</button>
+      </div>
+
+      <form id="loginPanel" class="auth-form" role="tabpanel" aria-labelledby="loginTab" novalidate>
+        <label class="field">
+          <span>이메일</span>
+          <input id="loginEmail" type="email" autocomplete="email" placeholder="이메일 주소를 입력해주세요." required>
+        </label>
+        <label class="field">
+          <span>비밀번호</span>
+          <input id="loginPassword" type="password" autocomplete="current-password" placeholder="비밀번호를 입력해주세요." required>
+        </label>
+        <button class="primary-button" type="submit">로그인</button>
+      </form>
+
+      <form id="signupPanel" class="auth-form" role="tabpanel" aria-labelledby="signupTab" hidden novalidate>
+        <label class="field">
+          <span>이메일</span>
+          <input id="signupEmail" type="email" autocomplete="email" placeholder="이메일 주소를 입력해주세요." required>
+        </label>
+        <label class="field">
+          <span>비밀번호</span>
+          <input id="signupPassword" type="password" autocomplete="new-password" placeholder="비밀번호를 입력해주세요." required>
+        </label>
+        <label class="field">
+          <span>닉네임</span>
+          <input id="signupNickname" type="text" autocomplete="nickname" maxlength="30" placeholder="사용할 닉네임을 입력해주세요." required>
+        </label>
+        <label class="field">
+          <span>회사 / 단체 / 개인 이름 <em>선택</em></span>
+          <input id="signupDisplayName" type="text" maxlength="50" placeholder="입력하지 않으면 닉네임을 사용합니다.">
+        </label>
+        <button class="primary-button" type="submit">회원가입</button>
+      </form>
+
+      <div class="separator"><span>또는</span></div>
+      <div id="googleButton" aria-label="Google 계정으로 계속하기" style="display:flex;justify-content:center;min-height:44px;"></div>
+      <p class="switch-copy" id="switchCopy">아직 회원이 아니신가요? <button type="button" id="switchButton">회원가입</button></p>
+      <p class="notice" id="authNotice" role="status" aria-live="polite"></p>
+    </section>
+    <footer class="page-footer">© 2026 ideal. 아이디어가 가치가 되는 곳</footer>
+  </main>
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+  <script src="session.js"></script>
+  <script src="auth.js"></script>
+</body>
+</html>

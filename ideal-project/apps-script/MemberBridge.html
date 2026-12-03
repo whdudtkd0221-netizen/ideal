@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>아이딜 회원 연결</title></head>
+<body data-origin="<?= appOrigin ?>" data-channel="<?= channel ?>">
+<script>
+(() => {
+  const { origin, channel } = document.body.dataset;
+  // Apps Script nests the HTML service document inside its own sandbox frame.
+  let ancestor = window;
+  const parents = [];
+  while (ancestor !== ancestor.parent) {
+    ancestor = ancestor.parent;
+    parents.push(ancestor);
+  }
+  function connect(event) {
+    if (event.origin !== origin || !parents.includes(event.source)) return;
+    if (event.data?.type !== 'ideal-connect' || event.data.channel !== channel || !event.ports[0]) return;
+    window.removeEventListener('message', connect);
+    const port = event.ports[0];
+    port.onmessage = ({ data }) => {
+      const reply = result => port.postMessage({ id: data.id, result });
+      google.script.run.withSuccessHandler(reply)
+        .withFailureHandler(() => reply({ success: false, code: 'UNKNOWN', message: '서버 응답을 확인하지 못했습니다.' }))
+        .memberRequest(data.input);
+    };
+    port.postMessage({ ready: true });
+  }
+  window.addEventListener('message', connect);
+  for (const parent of parents) parent.postMessage({ type: 'ideal-ready', channel }, origin);
+})();
+</script></body></html>

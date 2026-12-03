@@ -1,0 +1,33 @@
+.account-bar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  color: #405579;
+  font: 600 13px/1.5 "Noto Sans KR", sans-serif;
+}
+.account-bar a, .account-bar button {
+  padding: 5px 2px;
+  border: 0;
+  background: transparent;
+  color: #2455b7;
+  font: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+.account-bar a:hover, .account-bar button:hover { text-decoration: underline; }
+.account-bar [role=status]:empty { display: none; }
+.account-bar [role=status] { overflow-wrap: anywhere; }
+.page > .account-bar { width: min(100%, 960px); }
+@media (max-width: 780px) {
+  .site-header:has(.account-bar), .header-inner:has(.account-bar) {
+    height: auto; min-height: 65px; flex-wrap: wrap; gap: 3px 10px;
+  }
+  .topbar:has(.account-bar) { height: auto; }
+  .site-header .account-bar, .header-inner .account-bar {
+    width: 100%; padding-bottom: 5px; font-size: 12px;
+  }
+}
+.save-feedback { color: #263e68; margin: 8px 0; overflow-wrap: anywhere; }
+.save-feedback.error { color: #96322c; }

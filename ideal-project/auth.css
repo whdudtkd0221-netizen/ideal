@@ -1,0 +1,38 @@
+*{box-sizing:border-box}
+:root{--blue:#3768f5;--blue-dark:#244bc9;--ink:#20263a;--muted:#778096;--line:#e3e8f2;--soft:#f5f7fc}
+html,body{min-height:100%;margin:0}
+body{font-family:"Noto Sans KR",sans-serif;color:var(--ink);background:linear-gradient(180deg,#fff 0%,#f8f9fd 100%);letter-spacing:-.035em}
+button,input{font:inherit}
+button,a{-webkit-tap-highlight-color:transparent}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid rgba(55,104,245,.24);outline-offset:3px}
+.auth-page{min-height:100vh;position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:56px 20px 24px}
+.ambient{position:absolute;z-index:-1;border-radius:50%;filter:blur(2px);pointer-events:none}
+.ambient-one{width:420px;height:420px;left:-220px;top:10%;background:radial-gradient(circle,rgba(76,151,255,.17),transparent 70%)}
+.ambient-two{width:460px;height:460px;right:-250px;bottom:-15%;background:radial-gradient(circle,rgba(120,143,255,.14),transparent 70%)}
+.back-home{position:absolute;top:28px;left:max(24px,calc((100% - 1080px)/2));color:#6c7892;text-decoration:none;font-size:13px;font-weight:600}
+.auth-card{width:min(100%,430px);padding:34px 34px 27px;background:rgba(255,255,255,.94);border:1px solid rgba(218,226,241,.9);border-radius:25px;box-shadow:0 22px 65px rgba(35,53,104,.11);text-align:center}
+.logo-link{display:inline-flex;align-items:center;justify-content:center;margin:0 auto 15px}
+.logo-link img{display:block;width:112px;max-height:54px;object-fit:contain}
+h1{margin:0;color:#202944;font-size:23px;font-weight:800;letter-spacing:-.06em}
+.welcome-copy{margin:8px 0 23px;color:var(--muted);font-size:13px;line-height:1.6}
+.auth-tabs{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;margin-bottom:21px;background:#f0f2f8;border-radius:13px}
+.auth-tab{min-height:41px;border:0;border-radius:10px;background:transparent;color:#778096;font-size:14px;font-weight:700;cursor:pointer;transition:.18s}
+.auth-tab.active{background:#fff;color:var(--blue);box-shadow:0 3px 10px rgba(33,54,105,.08)}
+.auth-form{display:flex;flex-direction:column;gap:13px;text-align:left}
+.field{display:flex;flex-direction:column;gap:6px;color:#3d4964;font-size:12px;font-weight:700}
+.field em{margin-left:5px;color:#98a1b3;font-size:11px;font-style:normal;font-weight:500}
+.field input{width:100%;height:45px;padding:0 14px;border:1px solid #dfe4ee;border-radius:11px;background:#fff;color:#20263a;font-size:13px;outline:none;transition:border-color .18s,box-shadow .18s}
+.field input::placeholder{color:#a5adbd}
+.field input:focus{border-color:#7da0ff;box-shadow:0 0 0 3px rgba(55,104,245,.09)}
+.primary-button{height:47px;margin-top:4px;border:0;border-radius:11px;background:linear-gradient(100deg,#3979f5,#2860e8);color:#fff;font-size:14px;font-weight:800;box-shadow:0 8px 18px rgba(55,104,245,.18);cursor:pointer;transition:transform .18s,filter .18s}
+.primary-button:hover,.google-button:hover{filter:brightness(.98);transform:translateY(-1px)}
+.separator{display:flex;align-items:center;gap:13px;margin:20px 0 16px;color:#8d96a9;font-size:12px}
+.separator:before,.separator:after{content:"";height:1px;flex:1;background:#e6eaf2}
+.google-button{width:100%;height:45px;display:flex;align-items:center;justify-content:center;gap:10px;border:1px solid #dfe4ee;border-radius:11px;background:#fff;color:#333e57;font-size:13px;font-weight:700;cursor:pointer;transition:.18s}
+.google-g{font-family:Arial,sans-serif;font-size:19px;font-weight:800;background:conic-gradient(from -45deg,#4285f4 0 25%,#34a853 25% 48%,#fbbc05 48% 70%,#ea4335 70% 86%,#4285f4 86%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.switch-copy{margin:20px 0 0;color:#7b8498;font-size:12px}
+.switch-copy button{padding:0;border:0;background:none;color:var(--blue);font-weight:800;cursor:pointer}
+.notice{min-height:18px;margin:10px 0 0;color:#d04b4b;font-size:11px;line-height:1.5}
+.page-footer{margin-top:22px;color:#a0a8b8;font-size:11px}
+[hidden]{display:none!important}
+@media(max-width:520px){.auth-page{justify-content:flex-start;padding:74px 16px 22px}.back-home{top:24px;left:20px}.auth-card{padding:28px 22px 23px;border-radius:21px}.logo-link img{width:100px}h1{font-size:21px}.welcome-copy{font-size:12px;margin-bottom:20px}.field input{height:44px}}

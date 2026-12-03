@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="ideal 맞춤 아이디어 추천">
+  <title>맞춤 아이디어 찾기 | ideal</title>
+  <link rel="stylesheet" href="buyer-recommend.css">
+<link rel="stylesheet" href="account.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="header-inner">
+      <a class="brand" href="explore.html" aria-label="ideal 아이디어 탐색으로 이동">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 3.5c4.7 0 8.5 3.3 8.5 7.4 0 3.1-2.1 5.7-5.1 6.8-.7.3-1.1.8-1.1 1.5v.3H9.7v-.3c0-.7-.4-1.2-1.1-1.5-3-1.1-5.1-3.7-5.1-6.8C3.5 6.8 7.3 3.5 12 3.5Z" fill="currentColor" opacity=".96"/><path d="M9.1 20h5.8M9.8 22h4.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </span><span>ideal</span>
+      </a>
+      <div class="header-label">맞춤 아이디어 찾기</div>
+      <nav class="account-bar" data-account aria-label="회원 메뉴"></nav>
+    </div>
+  </header>
+  <main class="page-shell">
+    <section class="conversation-wrap" aria-label="맞춤 아이디어 추천">
+      <div class="progress-area" id="progressArea">
+        <div class="progress-dots" id="progressDots"></div>
+        <span class="progress-count" id="progressCount">1 / 6</span>
+      </div>
+      <div class="conversation" id="conversation" aria-live="polite"></div>
+      <div class="composer" id="composer"></div>
+    </section>
+  </main>
+  <div class="toast" id="toast" role="status"></div>
+  <script>window.IDEAL_API_URL = 'https://script.google.com/macros/s/AKfycbxFPhkykJGucLiI1f4GLhP5SPKB-XLb1tPwodw3LIEM6qXL4ZpsiBl4lDgrvojkn8pQow/exec';</script>
+  <script src="session.js"></script>
+  <script src="buyer-recommend.js"></script>
+</body>
+</html>

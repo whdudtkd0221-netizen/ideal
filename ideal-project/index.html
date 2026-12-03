@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ideal - 아이디어가 가치가 되는 곳">
+  <title>ideal | 아이디어가 가치가 되는 곳</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="account.css">
+</head>
+
+<body>
+  <main class="page">
+    <div class="background-shape shape-one"></div>
+    <div class="background-shape shape-two"></div>
+    <div class="background-shape shape-three"></div>
+
+    <nav class="account-bar" data-account aria-label="회원 메뉴"></nav>
+    <section class="hero">
+      <img class="logo" src="images/ideal-logo.png" alt="ideal 로고">
+      <p class="tagline">아이디어가 가치가 되는 곳</p>
+      <p class="intro">좋은 아이디어가 새로운 기회로 이어지는 플랫폼, 아이딜</p>
+    </section>
+
+    <section class="role-section" aria-label="이용자 유형 선택">
+      <article class="role-card buyer-card">
+        <div class="image-wrap">
+          <img src="images/buyer.png" alt="아이디어를 찾는 구매자 일러스트">
+        </div>
+        <div class="card-content">
+          <span class="role-label">BUYER</span>
+          <h2>구매자</h2>
+          <p class="card-title">아이디어를 찾고 있어요</p>
+          <p class="card-description">새로운 사업 아이디어를<br>발견해보세요.</p>
+          <button class="start-button buyer-button" type="button" data-role="buyer">
+            구매자로 시작하기
+            <span aria-hidden="true">→</span>
+          </button>
+        </div>
+      </article>
+
+      <article class="role-card seller-card">
+        <div class="image-wrap">
+          <img src="images/seller.png" alt="아이디어를 판매하는 판매자 일러스트">
+        </div>
+        <div class="card-content">
+          <span class="role-label">SELLER</span>
+          <h2>판매자</h2>
+          <p class="card-title">아이디어를 판매하고 싶어요</p>
+          <p class="card-description">당신의 아이디어를<br>새로운 기회로 만들어보세요.</p>
+          <button class="start-button seller-button" type="button" data-role="seller">
+            판매자로 시작하기
+            <span aria-hidden="true">→</span>
+          </button>
+        </div>
+      </article>
+    </section>
+
+    <footer class="footer">
+      © 2026 ideal. 아이디어가 가치가 되는 곳
+    </footer>
+  </main>
+
+  <script src="session.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

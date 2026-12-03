@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ideal에서 다양한 사업 아이디어를 탐색해보세요.">
+  <title>아이디어 탐색 | ideal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="explore.css">
+<link rel="stylesheet" href="account.css">
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="explore.html" aria-label="ideal 아이디어 탐색으로"><img src="images/ideal-logo.png" alt="ideal"></a>
+    <nav class="main-nav" aria-label="주요 메뉴"><a class="active" href="explore.html">아이디어 탐색</a><a href="buyer-recommend.html" class="nav-action-link">아이디어 추천받기</a><a href="seller.html" class="nav-action-link">아이디어 등록</a></nav>
+  <nav class="account-bar" data-account aria-label="회원 메뉴"></nav></header>
+  <main class="container">
+    <section class="intro-hero"><span class="eyebrow">IDEA DISCOVERY</span><h1>새로운 가능성을 <em>발견하세요.</em></h1><p>다양한 사업 아이디어를 둘러보고, 당신의 다음 기회를 찾아보세요.</p>
+      <form class="search-form" id="searchForm"><span class="search-icon" aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="어떤 아이디어를 찾으시나요?" aria-label="아이디어 검색"><button type="submit">검색</button></form>
+    </section>
+    <section class="browse-section" aria-label="아이디어 목록">
+      <div class="category-row" id="categoryRow" aria-label="카테고리 필터"></div>
+      <div class="toolbar"><div><h2>아이디어 둘러보기</h2><p id="resultCount" aria-live="polite">아이디어를 불러오는 중입니다.</p></div>
+        <label class="sort-control">정렬 <select id="sortSelect"><option value="latest">최신순</option><option value="priceAsc">낮은 가격순</option><option value="priceDesc">높은 가격순</option></select></label>
+      </div>
+      <div class="filter-panel"><label>최소 가격 <input id="minPrice" type="number" min="0" inputmode="numeric" placeholder="금액 제한 없음"></label><span class="range-dash">~</span><label>최대 가격 <input id="maxPrice" type="number" min="0" inputmode="numeric" placeholder="금액 제한 없음"></label><button id="resetFilters" class="reset-button" type="button">초기화</button></div>
+      <div class="idea-grid" id="ideaGrid"><div class="state-card">아이디어 정보를 불러오고 있어요.</div></div>
+      <div class="pagination" id="pagination" aria-label="페이지 이동"></div>
+    </section>
+  </main>
+  <footer class="site-footer">© 2026 ideal. 아이디어가 가치가 되는 곳</footer>
+  <script src="session.js"></script>
+  <script src="explore.js"></script>
+</body></html>
